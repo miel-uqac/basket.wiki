@@ -4,8 +4,8 @@
 
 Avant de commencer, assurez-vous d'avoir les éléments suivants installés :
 
-- [Prérequis 1]
-- [Prérequis 2]
+- 
+- 
 
 ## Installation
 
