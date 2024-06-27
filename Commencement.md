@@ -13,7 +13,7 @@ Pour installer le projet, suivez ces étapes :
 
 ```bash
 # Clonez le dépôt
-git clone https://github.com/username/repository.git
+git clone https://github.com/miel-uqac/basket.git
 
 # Accédez au répertoire du projet
 cd repository
