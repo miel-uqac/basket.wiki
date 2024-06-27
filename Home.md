@@ -11,5 +11,5 @@ Bienvenue sur le Wiki du projet TRUQAC. Ce projet a pour objectif de ....
 
 ## Liens Importants
 
-- [Dépôt GitHub](URL_du_dépôt)
+- [Dépôt GitHub](https://github.com/miel-uqac/basket/)
 - [Site Web](https://truqac-test.web.app/)
