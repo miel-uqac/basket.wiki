@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Cette page identifie les principaux domaines où des améliorations peuvent être apportées pour optimiser le projet [Nom du Projet].
+Cette page identifie les principaux domaines où des améliorations peuvent être apportées pour optimiser le projet TRUQAC.
 
 ## 1. Performance
 
