@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Bienvenue sur le Wiki du projet TRUQAC. Ce projet a pour objectif d'offrir une plateforme ludique sensibiliser au tri des déchets dans le milieu universitaire via un panier de basket avec reconnaissance (puis tri) automatiquement des objets.
+Bienvenue sur le Wiki du projet TRUQAC. Ce projet a pour objectif d'offrir une plateforme ludique pour sensibiliser au tri des déchets dans le milieu universitaire via un panier de basket avec reconnaissance (puis tri) automatiquement des objets.
 
 ## Objectifs du Projet
 
