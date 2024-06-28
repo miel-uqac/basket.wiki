@@ -12,7 +12,7 @@ Bienvenue sur le Wiki du projet TRUQAC. Ce projet a pour objectif d'offrir une p
 
 ## Element essentiel au projet 
 
-(https://github.com/miel-uqac/basket/assets/121887279/6149d97c-eb96-4aae-b3d5-641cf67b41f1)
+![Présentation graphique hypothétique](https://github.com/miel-uqac/basket/assets/121887279/140989d1-33f2-4e14-a1e4-b94a452c0815)
 
 
 ## Liens Importants
