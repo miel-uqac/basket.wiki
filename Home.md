@@ -10,7 +10,7 @@ Bienvenue sur le Wiki du projet TRUQAC. Ce projet a pour objectif d'offrir une p
 - [Sensibilisation]
 - [Education]
 
-## Element essentiel au projet 
+## Présentation des éléments hypothétiques du projet
 
 ![Présentation graphique hypothétique](https://github.com/miel-uqac/basket/assets/121887279/140989d1-33f2-4e14-a1e4-b94a452c0815)
 
