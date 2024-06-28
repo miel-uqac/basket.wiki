@@ -11,7 +11,9 @@ Bienvenue sur le Wiki du projet TRUQAC. Ce projet a pour objectif d'offrir une p
 - [Education]
 
 ## Element essentiel au projet 
-![presentation](https://github.com/miel-uqac/basket/assets/121887279/efd3c300-2ac5-4a3f-9462-b9db24b951c0)
+
+(https://github.com/miel-uqac/basket/assets/121887279/6149d97c-eb96-4aae-b3d5-641cf67b41f1)
+
 
 ## Liens Importants
 
