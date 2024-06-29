@@ -4,7 +4,7 @@
 
 Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution complète pour l'authentification, la base de données et l'hébergement. Les composants principaux sont :
 
-- **Frontend** : Développé avec Javascript.
+- **Frontend** : Développé avec Javascript, Node.js.
 - **Backend** : Fonctionnalités gérées par Firebase.
 
 ## Diagramme d'Architecture
@@ -15,7 +15,7 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
 
 ### Frontend
 
-- **Technologie** : JavaScript
+- **Technologie** : JavaScript, Node.js
 - **Fonctionnalités** :
   - Interface utilisateur réactive.
 
