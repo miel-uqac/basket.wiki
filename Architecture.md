@@ -50,5 +50,5 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
 - **package.json** : Fichier qui définit les dépendances du projet et contient des scripts pour automatiser les tâches de build, de déploiement et de gestion des environnements de développement.
 - **webpack.config.js** : Fichier de configuration pour Webpack, spécifiant comment les fichiers JavaScript doivent être compilés et optimisés pour le déploiement.
 - **package-lock.json** : Fichier généré par "npm" qui contient la version exacte de chaque dépendance installée. Il assure la reproductibilité des installations sur différentes machines et environnements de développement.
-- **database.rules.json :  Fichier de règles de sécurité pour Firebase Realtime Database. Définit les règles d'accès et de validation des données.
+- **database.rules.json** :  Fichier de règles de sécurité pour Firebase Realtime Database. Définit les règles d'accès et de validation des données.
 
