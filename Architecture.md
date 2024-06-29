@@ -33,16 +33,18 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
   - Déploiement du frontend avec `firebase deploy`
   - Hébergement via Firebase
 
-## Fichiers du Projet
+## Dossiers du Projet
 ### Frontend
-- index.html : Fichier principal HTML, structure de base de l'application.
-- styles.css : Fichier CSS pour le style de l'application.
-- app.js : Script JavaScript principal pour gérer l'interactivité de l'application.
-- components/ : Répertoire contenant des composants réutilisables de l'interface utilisateur.
+- index.html : Page d'accueil d'authentification (connexion).  
+- public/styles : Répertoire pour les fichiers CSS pour le style des divers page de l'application.
 - images/ : Répertoire pour les images utilisées dans l'application.
+- auth/ : Répertoire pour les pages utilisées qui sont lié à l'authentification de l'utilisateur (connexion, inscription ...).
+- app/ : Répertoire pour les pages utilisées qui sont lié à l'application après l'authentification de l'utilisateur (profil, leaderboard).
+- build/ : Répertoire pour les script javascript provenant de (javascript/app.js/haché) afin de rendre le code client le moins lisible grâce à webpack.
+
 ### Backend
 - firebase.json : Configuration Firebase pour le déploiement et l'hébergement.
 - .firebaserc : Configuration des projets Firebase.
 - functions/ : Répertoire contenant les fonctions cloud pour gérer les opérations backend.
-- index.js : Point d'entrée pour les fonctions cloud.
+- javascript/app.js : Script JavaScript principal pour gérer l'interactivité de l'application (main). Structure de base de l'application. Sert principalement à savoir sur qu'elle page l'on se trouve et à initié la configuration Firebase. (Voir documentation)
 - package.json : Dépendances et scripts pour les fonctions cloud
