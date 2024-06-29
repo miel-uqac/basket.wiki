@@ -35,13 +35,13 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
 
 ## Dossiers du Projet
 ### Frontend
-- **index.html** : Page principal de l'application (connexion).  
-- **404.html** :  Page d'erreur pour gérer les erreurs de type 404 (page non trouvée) sur Firebase Hosting. 
+- **public/index.html** : Page principal de l'application (connexion).  
+- **public/404.html** :  Page d'erreur pour gérer les erreurs de type 404 (page non trouvée) sur Firebase Hosting. 
 - **public/styles** : Répertoire pour les fichiers CSS pour le style des divers page de l'application.
-- **images/** : Répertoire pour les images utilisées dans l'application.
-- **auth/** : Répertoire pour les pages HTML utilisées qui sont lié à l'authentification de l'utilisateur (connexion, inscription ...).
-- **app/** : Répertoire pour les pages HTML utilisées qui sont lié à l'application après l'authentification de l'utilisateur (profil, leaderboard).
-- **build/** : Répertoire pour les script JavaScript provenant de (javascript/app.js/haché) afin de rendre le code client le moins lisible grâce à webpack.
+- **public/images/** : Répertoire pour les images utilisées dans l'application.
+- **public/auth/** : Répertoire pour les pages HTML utilisées qui sont lié à l'authentification de l'utilisateur (connexion, inscription ...).
+- **public/app/** : Répertoire pour les pages HTML utilisées qui sont lié à l'application après l'authentification de l'utilisateur (profil, leaderboard).
+- **public/build/** : Répertoire pour les script JavaScript provenant de (javascript/app.js/haché) afin de rendre le code client le moins lisible grâce à webpack.
 
 ### Backend
 - **firebase.json** : Configuration Firebase pour le déploiement et l'hébergement.
