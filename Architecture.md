@@ -47,3 +47,5 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
 - .firebaserc : Configuration du projets Firebase.
 - javascript/app.js : Script javaScript principal pour gérer l'interactivité de l'application (main). Structure de base de l'application. Sert principalement à savoir sur qu'elle page l'on se trouve et à initié la configuration Firebase. (Voir documentation)
 - package.json : Dépendances et scripts pour les fonctions cloud
+- **webpack.config.js** : Fichier de configuration pour Webpack, spécifiant comment les fichiers JavaScript doivent être compilés et optimisés pour le déploiement.
+
