@@ -35,7 +35,7 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
 
 ## Dossiers du Projet
 ### Frontend
-- index.html : Page d'accueil d'authentification (connexion).  
+- index.html : Page principal de l'application (connexion).  
 - public/styles : Répertoire pour les fichiers CSS pour le style des divers page de l'application.
 - images/ : Répertoire pour les images utilisées dans l'application.
 - auth/ : Répertoire pour les pages utilisées qui sont lié à l'authentification de l'utilisateur (connexion, inscription ...).
