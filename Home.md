@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Bienvenue sur le Wiki du projet TRUQAC. Ce projet a pour objectif d'offrir une plateforme ludique pour sensibiliser au tri des déchets dans le milieu universitaire via un panier de basket avec reconnaissance (puis tri) automatiquement des objets.
+Bienvenue sur le Wiki du projet TRUQAC. Ce projet a pour objectif d'offrir une plateforme ludique pour sensibiliser au tri des déchets dans le milieu universitaire via un panier de basket avec reconnaissance (puis tri) automatique des objets.
 
 ## Objectifs du Projet
 
@@ -15,7 +15,7 @@ Bienvenue sur le Wiki du projet TRUQAC. Ce projet a pour objectif d'offrir une p
 ![Présentation graphique hypothétique](https://github.com/miel-uqac/basket/assets/121887279/25f874b8-0dc7-4a17-9e1e-62168989bc0a)
 
 
-## Liens Importants
+## Liens importants
 
 - [Dépôt GitHub](https://github.com/miel-uqac/basket/)
 - [Site Web](https://truqac-test.web.app/)
