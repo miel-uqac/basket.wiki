@@ -77,6 +77,8 @@ Ce workflow est automatiquement déclenché à chaque fois que des modifications
 
 - Assurez-vous d'avoir des commits prêts à être poussés sur la branche `next` avant de les fusionner avec `phase_test`.
 - La fusion de `next` vers `phase_test` activera automatiquement le workflow pour déployer votre application sur Firebase Hosting.
+- Après la fusion, la branche `next` sera automatiquement détruite sur GitHub.
+
 
 ### Prévisualisation du déploiement sur chaque Pull Request
 
