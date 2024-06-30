@@ -4,8 +4,8 @@
 
 Avant de commencer, assurez-vous d'avoir les éléments suivants installés :
 
-- 
-- 
+- Git : [https://git-scm.com/book/en/v2]
+- Window PowerShell (facultative) : [https://learn.microsoft.com/fr-fr/powershell/]
 
 ## Installation
 
