@@ -8,14 +8,11 @@ Cette page identifie les principaux domaines où des améliorations peuvent êtr
 
 ### Problème
 
-Toutes les vérifications, y compris les regex pour les emails et les mots de passe, sont effectuées côté client, ce qui peut compromettre la sécurité.
+Toutes les vérifications, y compris les regex pour les vérifications d'e-mails et des mots de passe, sont effectuées côté client, ce qui peut compromettre la sécurité.
 
 ### Suggestions
 
 - Effectuer les validations critiques côté serveur pour éviter les manipulations côté client.
-- Utiliser des bibliothèques de validation robustes côté serveur pour les emails et les mots de passe.
-- Mettre en place des critères de sécurité solides pour les mots de passe, tels que la longueur minimale, l'utilisation de caractères spéciaux, et des vérifications de force.
-- Assurer le chiffrement des communications entre le client et le serveur pour protéger les données sensibles.
 
 
 ## 2. Maintenabilité
