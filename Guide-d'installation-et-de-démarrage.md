@@ -68,3 +68,15 @@ npm run build:prod && firebase hosting:channel:deploy preview --expires 1h
 Cette commande construit le projet en mode production puis déploie le site sur Firebase Hosting. Elle est utilisée pour déployer la version finale et stable du projet en production.
 
 npm run build:prod && firebase deploy --only hosting
+
+## GitHub Actions
+
+### Workflows Définis
+
+#### 1. Déploiement sur la branche `phase_test` lors d'un push
+
+Ce workflow déploie automatiquement le projet sur Firebase Hosting chaque fois qu'un push est effectué sur la branche `phase_test`.
+
+#### 2. Prévisualisation du déploiement sur chaque Pull Request
+
+Ce workflow déploie une version de prévisualisation du projet sur Firebase Hosting à chaque fois qu'une Pull Request est créée.
