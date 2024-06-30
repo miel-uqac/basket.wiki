@@ -29,4 +29,4 @@ Le code peut devenir difficile à maintenir avec le temps, surtout si les valida
 
 ## Conclusion
 
-En apportant ces améliorations, le projet TRUQAC pourra non seulement améliorer sa performance et sa sécurité, mais également offrir une meilleure expérience utilisateur et une maintenabilité accrue du code.
+En apportant ces améliorations, le projet TRUQAC pourra améliorer sa performance mais aussi sa sécurité et également offrir une meilleure expérience utilisateur et une maintenabilité accrue du code.
