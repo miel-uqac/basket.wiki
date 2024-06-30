@@ -24,6 +24,9 @@ git checkout phase_test
 # Installez les dépendances.
 npm install
 
+# Installez Firebase.
+ npm install -g firebase-tools
+
 ```
 ## Commandes npm
 
