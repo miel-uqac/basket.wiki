@@ -6,7 +6,7 @@ Avant de commencer, assurez-vous d'avoir les éléments suivants installés :
 
 - [Git](https://git-scm.com/book/)
 - [Window PowerShell (facultative)](https://learn.microsoft.com/fr-fr/powershell/)
-- [npm/Node.js]https://nodejs.org/fr
+- [npm/Node.js](https://nodejs.org/fr)
 ## Installation
 
 Pour installer le projet, suivez ces étapes :
