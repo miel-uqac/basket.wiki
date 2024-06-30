@@ -13,7 +13,7 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
 ![Diagramme de flux Inscription](https://github.com/miel-uqac/basket/assets/121887279/76c84bb8-2b0b-4f87-9339-4952ebf99974)
 
 ### Partie mot de passe oublié 1/2
-![Diagramme de flux mdp1](https://github.com/miel-uqac/basket/assets/121887279/442ed451-b5cd-4db6-9f3c-0c636cab5e80)
+![Diagramme de flux mdp1](https://github.com/miel-uqac/basket/assets/121887279/33e1155f-bac9-43c3-bffb-e125dc2effb8)
 
 ### Partie mot de passe oublié 2/2
 ![Diagramme de flux mdp2](https://github.com/miel-uqac/basket/assets/121887279/95cfbe9a-6cdc-4f14-8abc-566d481541cb)
