@@ -30,11 +30,11 @@ npm install
 
 # Si erreur de firebase (scripts est désactivée sur ce système)
 
-Set-ExecutionPolicy RemoteSigned // Dire Oui
+Set-ExecutionPolicy RemoteSigned # Dire Oui
 
 firebase login 
 
-Set-ExecutionPolicy Restricted // Dire Oui
+Set-ExecutionPolicy Restricted # Dire Oui
 
 
 
