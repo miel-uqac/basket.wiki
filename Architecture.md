@@ -29,8 +29,10 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
 
 
 ### Partie application 1/2
-![Diagramme de flux application](https://github.com/miel-uqac/basket/assets/121887279/239cc322-d4ff-4ac7-9cb4-4403c5c1f3d0)
+![Diagramme de flux application1](https://github.com/miel-uqac/basket/assets/121887279/239cc322-d4ff-4ac7-9cb4-4403c5c1f3d0)
 
+### Partie application 1/2
+![Diagramme de flux application2](https://github.com/miel-uqac/basket/assets/121887279/239cc322-d4ff-4ac7-9cb4-4403c5c1f3d0)
 
 
 ## Composants
