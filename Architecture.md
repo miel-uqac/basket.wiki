@@ -7,9 +7,10 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
 - **Frontend** : Développé avec Javascript, Node.js.
 - **Backend** : Fonctionnalités gérées par Firebase.
 
-## Diagramme d'Architecture
+## Diagramme de flux
 
-![Diagramme d'Architecture](url_vers_le_diagramme)
+![Diagramme de flux](https://github.com/miel-uqac/basket/assets/121887279/41dbca5a-eb94-481e-a7fd-73af923d4822)
+
 
 ## Composants
 
