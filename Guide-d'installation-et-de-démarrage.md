@@ -7,6 +7,7 @@ Avant de commencer, assurez-vous d'avoir les éléments suivants installés :
 - [Git](https://git-scm.com/book/)
 - [Window PowerShell (facultative)](https://learn.microsoft.com/fr-fr/powershell/)
 - [npm/Node.js](https://nodejs.org/fr)
+- [Java22](https://www.oracle.com/java/technologies/downloads/?er=221886#jdk22)
 ## Installation
 
 Pour installer le projet, suivez ces étapes :
