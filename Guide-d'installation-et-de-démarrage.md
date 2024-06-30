@@ -28,6 +28,18 @@ npm install
 # Installez Firebase.
  npm install -g firebase-tools
 
+# Si erreur de firebase (scripts est désactivée sur ce système)
+
+Set-ExecutionPolicy RemoteSigned // Dire Oui
+
+firebase login 
+
+Set-ExecutionPolicy Restricted // Dire Oui
+
+
+
+
+
 ```
 ## Commandes npm
 
