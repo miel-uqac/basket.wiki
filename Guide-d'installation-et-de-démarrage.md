@@ -16,7 +16,7 @@ Pour installer le projet, suivez ces étapes :
 git clone https://github.com/miel-uqac/basket.git
 
 # Accédez au répertoire du projet
-cd repository
+cd repertoire
 
 # Installez les dépendances.
 npm install
