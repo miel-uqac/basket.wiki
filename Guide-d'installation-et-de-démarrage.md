@@ -71,12 +71,12 @@ npm run build:prod && firebase deploy --only hosting
 
 ## Utilisation des Workflows GitHub Actions
 
-### Déploiement sur la branche `phase_test` lors d'un push
+### Déploiement sur la branche `phase_test` lors de la fusion depuis la branche `next`
 
-Ce workflow est automatiquement déclenché à chaque fois qu'un push est effectué sur la branche `phase_test`. Il construit le projet et le déploie sur Firebase Hosting.
+Ce workflow est automatiquement déclenché à chaque fois que des modifications sont fusionnées depuis la branche `next` vers la branche `phase_test`. Il construit le projet et le déploie sur Firebase Hosting.
 
-- Assurez-vous d'avoir des commits prêts à être poussés sur la branche `phase_test`.
-- Tout push sur cette branche activera automatiquement le workflow pour déployer votre application sur Firebase Hosting.
+- Assurez-vous d'avoir des commits prêts à être poussés sur la branche `next` avant de les fusionner avec `phase_test`.
+- La fusion de `next` vers `phase_test` activera automatiquement le workflow pour déployer votre application sur Firebase Hosting.
 
 ### Prévisualisation du déploiement sur chaque Pull Request
 
@@ -87,4 +87,5 @@ Ce workflow est déclenché automatiquement à chaque fois qu'une Pull Request e
 - Vous pouvez consulter le lien de prévisualisation fourni dans la description de la Pull Request pour tester les modifications proposées.
 
 Ces workflows automatisent le processus de déploiement et de prévisualisation de l'application sur Firebase Hosting, intégrant ainsi la gestion des branches et Pull Requests avec GitHub Actions.
+
 
