@@ -5,12 +5,8 @@ Page dédiée aux ressources internet et au prototypage pour le projet TRUQAC. C
 #### Ressources Internet
 
 - **Vidéos**
-  - [Titre de la vidéo 1](lien_vers_la_video_1) - Description succincte de la vidéo.
-  - [Titre de la vidéo 2](lien_vers_la_video_2) - Description succincte de la vidéo.
-
-- **Articles**
-  - [Titre de l'article 1](lien_vers_l_article_1) - Résumé de l'article et son importance pour le projet.
-  - [Titre de l'article 2](lien_vers_l_article_2) - Résumé de l'article et son importance pour le projet.
+  - [Titre de la vidéo 1](lien_vers_la_video_1) - 
+  - [Titre de la vidéo 2](lien_vers_la_video_2) - 
 
 #### Prototypage
 
