@@ -4,7 +4,6 @@ Page dédiée aux ressources internet et au prototypage pour le projet TRUQAC. C
 
 #### Ressources Internet
 
-- **Ressource**
   - [Getting started with Firebase for the web](https://youtu.be/rQvOAnNvcNQ) 
   - [Getting started with Firebase Authentication on the web](https://youtu.be/rbuSx1yEgV8)
   - [Documentation Firebase](https://firebase.google.com/docs?hl=fr)
