@@ -80,11 +80,11 @@ Ce workflow est automatiquement déclenché à chaque fois qu'un push est effect
 
 ### Prévisualisation du déploiement sur chaque Pull Request
 
-Ce workflow est déclenché automatiquement à chaque fois qu'une Pull Request est créée. Il génère une version de prévisualisation du projet et la déploie sur Firebase Hosting.
+Ce workflow est déclenché automatiquement à chaque fois qu'une Pull Request est créée. Il génère une version de prévisualisation du projet TRUQAC et la déploie sur Firebase Hosting.
 
 - Pour voir une prévisualisation des changements proposés dans votre Pull Request, ouvrez simplement la Pull Request sur GitHub.
 - GitHub Actions va automatiquement construire et déployer la version de prévisualisation sur Firebase Hosting.
 - Vous pouvez consulter le lien de prévisualisation fourni dans la description de la Pull Request pour tester les modifications proposées.
 
-Ces workflows automatisent le processus de déploiement et de prévisualisation de votre application sur Firebase Hosting, intégrant ainsi la gestion de vos branches et Pull Requests avec GitHub Actions. Assurez-vous que votre projet est configuré avec les bonnes clés d'accès Firebase et que les dépendances nécessaires sont correctement installées et configurées dans votre environnement de développement local.
+Ces workflows automatisent le processus de déploiement et de prévisualisation de l'application sur Firebase Hosting, intégrant ainsi la gestion des branches et Pull Requests avec GitHub Actions.
 
