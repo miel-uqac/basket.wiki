@@ -5,7 +5,7 @@
 Avant de commencer, assurez-vous d'avoir les éléments suivants installés :
 
 - [Git](https://github.com/miel-uqac/basket/)
-- [Window PowerShell] (facultative) : (https://learn.microsoft.com/fr-fr/powershell/)
+- [Window PowerShell (facultative)](https://learn.microsoft.com/fr-fr/powershell/)
 
 ## Installation
 
