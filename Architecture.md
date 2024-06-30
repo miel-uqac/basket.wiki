@@ -46,7 +46,7 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
 ### Backend
 
 - **Technologie** : Firebase
-- **Services Utilisés** :
+- **Services utilisés** :
   - **Firebase Auth** : Pour la gestion des utilisateurs
 
 
@@ -57,21 +57,21 @@ Le projet TRUQAC utilise Firebase pour gérer le backend, offrant une solution c
   - Déploiement du frontend avec `firebase deploy`
   - Hébergement via Firebase
 
-## Dossiers du Projet
+## Dossiers du projet
 ### Frontend
-- **public/index.html** : Page principal de l'application (connexion).  
+- **public/index.html** : Page principale de l'application (connexion).  
 - **public/404.html** :  Page d'erreur pour gérer les erreurs de type 404 (page non trouvée) sur Firebase Hosting. 
-- **public/styles** : Répertoire pour les fichiers CSS pour le style des divers page de l'application.
+- **public/styles** : Répertoire pour les fichiers CSS pour le style des diverses pages de l'application.
 - **public/images/** : Répertoire pour les images utilisées dans l'application.
-- **public/auth/** : Répertoire pour les pages HTML utilisées qui sont lié à l'authentification de l'utilisateur (connexion, inscription ...).
-- **public/app/** : Répertoire pour les pages HTML utilisées qui sont lié à l'application après l'authentification de l'utilisateur (profil, leaderboard).
+- **public/auth/** : Répertoire pour les pages HTML utilisées qui sont liées à l'authentification de l'utilisateur (connexion, inscription ...).
+- **public/app/** : Répertoire pour les pages HTML utilisées qui sont liées à l'application après l'authentification de l'utilisateur (profil, leaderboard).
 - **public/build/** : Répertoire pour les script JavaScript provenant de (javascript/app.js/haché) afin de rendre le code client le moins lisible grâce à webpack.
 
 ### Backend
 - **firebase.json** : Configuration Firebase pour le déploiement et l'hébergement.
 - **.firebaserc** : Configuration du projets Firebase.
-- **javascript/** : Répertoire pour les script JavaScript pour gérer le backend (Authentification, UI, Page). 
-- **javascript/index.js** : Script JavaScript principal pour gérer l'interactivité de l'application (main). Structure de base de l'application. Sert principalement à savoir sur qu'elle page l'on se trouve et à initié la configuration Firebase. (Voir documentation)
+- **javascript/** : Répertoire pour les scripts JavaScript pour gérer le backend (Authentification, UI, Page). 
+- **javascript/index.js** : Script JavaScript principal pour gérer l'interactivité de l'application (main). Structure de base de l'application. Sert principalement à savoir sur quelle page l'on se trouve et à initier la configuration Firebase. (Voir documentation)
 - **package.json** : Fichier qui définit les dépendances du projet et contient des scripts pour automatiser les tâches de build, de déploiement et de gestion des environnements de développement.
 - **webpack.config.js** : Fichier de configuration pour Webpack, spécifiant comment les fichiers JavaScript doivent être compilés et optimisés pour le déploiement.
 - **package-lock.json** : Fichier généré par "npm" qui contient la version exacte de chaque dépendance installée. Il assure la reproductibilité des installations sur différentes machines et environnements de développement.
