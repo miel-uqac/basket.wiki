@@ -18,7 +18,7 @@ git clone https://github.com/miel-uqac/basket.git
 # Accédez au répertoire du projet
 cd basket
 
-# pour accéder à la branche contenant le projet test, branche main étant le projet en production 
+# (facultative) pour accéder à la branche contenant le projet test, branche main étant le projet en production 
 git checkout phase_test
 
 # Installez les dépendances.
