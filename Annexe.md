@@ -1,6 +1,6 @@
 ### Ressources Internet et Prototypage
 
-Bienvenue sur la page dédiée aux ressources internet et au prototypage pour le projet TRUQAC. Ci-dessous, vous trouverez une compilation de vidéos, articles, et outils utilisés pour développer et prototyper notre application.
+Page dédiée aux ressources internet et au prototypage pour le projet TRUQAC. Ci-dessous, vous trouverez une compilation de vidéos, articles, et outils utilisés pour développer et prototyper notre application.
 
 #### Ressources Internet
 
