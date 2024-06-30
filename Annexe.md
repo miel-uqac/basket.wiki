@@ -6,7 +6,7 @@ Page dédiée aux ressources internet et au prototypage pour le projet TRUQAC. C
 
 - **Vidéos**
   - [Getting started with Firebase for the web](https://youtu.be/rQvOAnNvcNQ) 
-  - [Titre de la vidéo 2](lien_vers_la_video_2) - 
+  - [Getting started with Firebase Authentication on the web](https://youtu.be/rbuSx1yEgV8)
 
 #### Prototypage
 
