@@ -24,6 +24,9 @@ git checkout phase_test
 # Installez les dépendances.
 npm install
 
+# Installez Webpack.
+npm install webpack
+
 ```
 ## Commandes npm
 
