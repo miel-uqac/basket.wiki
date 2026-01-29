@@ -7,6 +7,8 @@ Avec cette configuration, les performances obtenues sur des modèles de détecti
 
 L’objectif de cette phase était donc d’activer et de configurer correctement l’accélérateur Hailo afin de déporter l’inférence IA sur une puce spécialisée.
 
+Les éléments ci-dessous proviennent tous de la doc [officielle raspberry pi](https://www.raspberrypi.com/news/how-to-set-up-the-raspberry-pi-ai-kit-with-raspberry-pi-5/)
+
 ---
 
 ### 2. Identification du matériel et problème de documentation
