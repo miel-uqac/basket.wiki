@@ -1,6 +1,7 @@
 # [Accueil](https://github.com/miel-uqac/basked/wiki)
 # Projet
 * ### [Cahier des charges](https://github.com/miel-uqac/basket/wiki/Cahier-des-charges)
+* ### [Calendrier](https://github.com/miel-uqac/basket/wiki/Calendrier)
 * ### [Configuration du RPI](https://github.com/miel-uqac/basket/wiki/Configuration-du-raspberry-pour-la-puce-IA)
 * ### [Modification de la structure](https://github.com/miel-uqac/basket/wiki/Modifications-de-la-structure)
 * ### [Dimensions de la structure](https://github.com/miel-uqac/basket/wiki/Dimensions-de-la-structure)
