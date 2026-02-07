@@ -4,8 +4,6 @@ Il est essentiel de définir précisément la zone que l’on souhaite capturer 
 
 Cette disposition impose donc une zone de capture relativement large, ce qui a un impact direct sur le positionnement et la hauteur nécessaire de la caméra.
 
-![image](https://github.com/user-attachments/assets/3e0e9fac-aa80-46e3-ada0-db1c69783ced)
-
 ---
 
 ## Champ de vision (FOV) de la caméra
@@ -30,8 +28,6 @@ Une modification de la structure est donc envisagée. Celle-ci consisterait à s
 * réduction de la largeur de la zone à filmer,
 * diminution de la hauteur nécessaire pour placer la caméra,
 * amélioration potentielle de la précision globale du système.
-
-![image](https://github.com/user-attachments/assets/c8836ae1-8d2c-4a92-81bc-9a680ccab381)
 
 ---
 
