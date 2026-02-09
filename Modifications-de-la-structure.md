@@ -16,6 +16,8 @@ Cependant, des tests pratiques ont été réalisés à l’aide d’une règle d
 
 ![image](https://github.com/user-attachments/assets/2bd662a1-3c0e-417a-858c-c53499ea5b2b)
 
+Il est possible de télécharger le fichier GeoGebra des mesures [ici](https://bin.escartem.moe/2026/02/09/BpVYtMfGpP.ggb)
+
 ---
 
 ## Conséquences sur le positionnement de la caméra
