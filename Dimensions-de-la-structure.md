@@ -27,6 +27,20 @@
 - Toutes les dimensions sont exprimées en centimètres.
 - Les mesures sont prises hors tout (dimensions extérieures).
 
+---
+
+## Installation du nouveau panier
+
+L’ensemble des mesures du panier a été relevé avec précision. Les dimensions de la face d’attache correspondent exactement à celles présentées sur l’image ci-dessus. Ces mesures servent de référence pour garantir un montage conforme et stable.
+
+<img width="1287" height="1210" alt="image" src="https://github.com/user-attachments/assets/87850b81-05c4-47e0-b382-187e00273b82" />
+
+Le panier sera fixé au centre de la planche de bois, en position la plus basse possible, afin d’optimiser l’alignement et la solidité de l’installation. Cette position a été choisie pour assurer une bonne répartition des contraintes mécaniques et faciliter l’utilisation.
+
+Le fichier GeoGebra contenant l’intégralité des mesures et des repères utilisés pour cette installation est disponible [ici](https://bin.escartem.moe/2026/02/09/IKtzMe2EvF.ggb)
+
+---
+
 ## Positionnement de la caméra
 
 ### Contraintes
