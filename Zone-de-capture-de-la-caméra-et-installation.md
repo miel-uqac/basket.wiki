@@ -66,7 +66,14 @@ Dans cette configuration, on obtient un triangle proche d’un isocèle :
 
 Schéma de principe :
 
-![Position caméra](https://github.com/user-attachments/assets/bd630867-3faa-4538-b6a1-62040420a972)
+![Position caméra](https://github.com/user-attachments/assets/90f7a7e2-53e7-4f3b-9f06-41ce788e6ceb)
 
 GeoGebra (position caméra) :  
 https://bin.escartem.moe/2026/02/09/ugF7sTqrpW.ggb
+
+## 5. Installation
+
+Il faut maintenant faire tenir la caméra sur la structure, une planche de bois simple à été trouvée au dimensions 107cm x 9cm, l'installation serait donc la suivante :
+
+![img](https://github.com/user-attachments/assets/c60f6744-81c6-434a-bab8-be76b04bfb3a)
+
