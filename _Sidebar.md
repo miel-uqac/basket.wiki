@@ -3,8 +3,8 @@
 * ### [Cahier des charges](https://github.com/miel-uqac/basket/wiki/Cahier-des-charges)
 * ### [Calendrier](https://github.com/miel-uqac/basket/wiki/Calendrier)
 * ### [Configuration du RPI](https://github.com/miel-uqac/basket/wiki/Configuration-du-raspberry-pour-la-puce-IA)
-* ### [Modification de la structure](https://github.com/miel-uqac/basket/wiki/Modifications-de-la-structure)
-* ### [Dimensions de la structure](https://github.com/miel-uqac/basket/wiki/Dimensions-de-la-structure)
+* ### [Structure et installation du panier](https://github.com/miel-uqac/basket/wiki/Structure-et-installation-du-panier)
+* ### [Caméra et zone de capture](https://github.com/miel-uqac/basket/wiki/Cam%C3%A9ra-et-zone-de-capture)
 # [Ancien] Site internet
 * ### [Guide d'installation](https://github.com/miel-uqac/basket/wiki/%5BAncien-Site-Web%5D-Guide-d'installation-et-de-d%C3%A9marrage)
 * ### [Architecture](https://github.com/miel-uqac/basket/wiki/%5BAncien%5DArchitecture)
