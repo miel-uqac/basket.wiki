@@ -1,5 +1,3 @@
-# Structure et installation du panier
-
 ## 1. Dimensions générales de la structure
 
 | Élément | Dimension |
@@ -10,7 +8,7 @@
 | Hauteur à l’avant | 85 cm |
 | Hauteur du filet (au fond) | 140 cm |
 
-Toutes les dimensions sont exprimées en centimètres et correspondent aux mesures extérieures.
+Toutes les dimensions correspondent aux mesures extérieures.
 
 ---
 
@@ -23,8 +21,9 @@ Toutes les dimensions sont exprimées en centimètres et correspondent aux mesur
 | Épaisseur | 10 cm |
 | Largeur du trou central | 11 cm |
 
-La planche arrière constitue le support principal du panier.  
-Son épaisseur garantit la rigidité nécessaire pour absorber les contraintes mécaniques liées aux impacts.
+La planche arrière constitue le support principal du panier. Ceci donne cette disposition de la structure :
+
+![img](https://github.com/user-attachments/assets/a3d23657-0e24-4325-b397-ec5e072eca7f)
 
 ---
 
@@ -36,7 +35,7 @@ Le panier sera :
 
 - centré horizontalement sur la planche,
 - positionné le plus bas possible,
-- fixé solidement pour limiter la flexion du support.
+- fixé solidement via les 4 trous pour limiter la flexion du support.
 
 Cette position permet :
 - une meilleure répartition des contraintes,
@@ -44,6 +43,8 @@ Cette position permet :
 - un alignement optimal avec la caméra.
 
 ### Plaque de fixation
+
+Toutes les mesures de la plaque de fixation afin de modéliser des pièces de tests sont les suivantes :
 
 ![Fixation panier](https://github.com/user-attachments/assets/87850b81-05c4-47e0-b382-187e00273b82)
 
