@@ -69,7 +69,7 @@ Schéma de principe :
 ![Position caméra](https://github.com/user-attachments/assets/90f7a7e2-53e7-4f3b-9f06-41ce788e6ceb)
 
 GeoGebra (position caméra) :  
-https://bin.escartem.moe/2026/02/09/ugF7sTqrpW.ggb
+https://bin.escartem.moe/2026/02/11/byFaaf02LK.ggb
 
 ## 5. Installation
 
