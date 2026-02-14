@@ -4,7 +4,7 @@
 * ### [Calendrier](https://github.com/miel-uqac/basket/wiki/Calendrier)
 * ### [Configuration du RPI](https://github.com/miel-uqac/basket/wiki/Configuration-du-raspberry-pour-la-puce-IA)
 * ### [Structure et installation du panier](https://github.com/miel-uqac/basket/wiki/Structure-et-installation-du-panier)
-* ### [Caméra et zone de capture](https://github.com/miel-uqac/basket/wiki/Cam%C3%A9ra-et-zone-de-capture)
+* ### [Zone de capture de la caméra et installation](https://github.com/miel-uqac/basket/wiki/Zone-de-capture-de-la-cam%C3%A9ra-et-installation)
 # [Ancien] Site internet
 * ### [Guide d'installation](https://github.com/miel-uqac/basket/wiki/%5BAncien-Site-Web%5D-Guide-d'installation-et-de-d%C3%A9marrage)
 * ### [Architecture](https://github.com/miel-uqac/basket/wiki/%5BAncien%5DArchitecture)
