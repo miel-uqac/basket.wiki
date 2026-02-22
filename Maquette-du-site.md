@@ -15,7 +15,7 @@ Une fois connecté, l’utilisateur accède à une page affichant :
 - Sa **position dans le classement**
 - Un bouton en bas permettant de **lancer une partie**
 
-![Page principale](image)
+<img width="280" height="500" alt="image" src="https://github.com/user-attachments/assets/37f7da6c-d6a2-4762-a9f5-dc7ae57df3ac" />
 
 ---
 
@@ -23,7 +23,7 @@ Une fois connecté, l’utilisateur accède à une page affichant :
 
 Après avoir lancé une partie, l’utilisateur arrive sur une page permettant de **scanner le QR code** de la partie.
 
-![Scan QR](image)
+<img width="280" height="500" alt="image" src="https://github.com/user-attachments/assets/3d34386b-1ef6-42d1-8028-2f5bb8698dae" />
 
 ---
 
@@ -38,7 +38,7 @@ Une fois le QR code scanné, l’utilisateur accède à la page de jeu avec :
 
 Il est également possible de scanner directement le QR code de la machine pour accéder à cette page.
 
-![Page de jeu](image)
+<img width="280" height="500" alt="image" src="https://github.com/user-attachments/assets/18503d44-ce58-4639-9339-22d0dcfad4fe" />
 
 ---
 
@@ -52,7 +52,7 @@ Cette page affiche :
 - Les **informations du compte**
 - La possibilité de **supprimer le compte**
 
-![Page compte](image)
+<img width="280" height="500" alt="image" src="https://github.com/user-attachments/assets/0ec326af-c438-4d77-8156-256cece56b34" />
 
 ---
 
@@ -64,4 +64,4 @@ La machine affichera une page contenant :
 - Le **joueur actuel**
 - Le **QR code pour jouer**
 
-![Écran machine](image)
+<img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/0c3e02dd-4137-4420-859a-c89ad3084aa3" />
