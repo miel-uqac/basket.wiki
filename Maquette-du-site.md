@@ -72,5 +72,5 @@ La machine affichera une page contenant :
 
 Après la version initiale du site, il à été mentionné de modifier le design afin de correspondre plus à celui du site de l'UQAC, toute l'interface du site à donc été refaite pour mieux y correspondre tout en laissant la logique intacte.
 
-<img width="1357" height="919" alt="image" src="https://github.com/user-attachments/assets/a732df26-f413-4322-99f8-c9716820e92b" />
+![img](https://github.com/user-attachments/assets/a732df26-f413-4322-99f8-c9716820e92b)
 
