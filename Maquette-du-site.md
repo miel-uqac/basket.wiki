@@ -65,3 +65,12 @@ La machine affichera une page contenant :
 - Le **QR code pour jouer**
 
 <img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/0c3e02dd-4137-4420-859a-c89ad3084aa3" />
+
+---
+
+# Modification de l'interface
+
+Après la version initiale du site, il à été mentionné de modifier le design afin de correspondre plus à celui du site de l'UQAC, toute l'interface du site à donc été refaite pour mieux y correspondre tout en laissant la logique intacte.
+
+<img width="1357" height="919" alt="image" src="https://github.com/user-attachments/assets/a732df26-f413-4322-99f8-c9716820e92b" />
+
