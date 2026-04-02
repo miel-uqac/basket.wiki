@@ -70,6 +70,22 @@ Deno.serve(async (req) => {
 })
 ```
 
+## Configuration des tables
+
+Afin de pouvoir faire des reqûetes à l'API Supabase, il faut exposer les tables, pour cela le script suivant à été lancé :
+
+```sql
+GRANT USAGE ON SCHEMA basket TO anon, authenticated, service_role;
+GRANT ALL ON ALL TABLES IN SCHEMA basket TO anon, authenticated, service_role;
+GRANT ALL ON ALL ROUTINES IN SCHEMA basket TO anon, authenticated, service_role;
+GRANT ALL ON ALL SEQUENCES IN SCHEMA basket TO anon, authenticated, service_role;
+ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA basket GRANT ALL ON TABLES TO anon, authenticated, service_role;
+ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA basket GRANT ALL ON ROUTINES TO anon, authenticated, service_role;
+ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA basket GRANT ALL ON SEQUENCES TO anon, authenticated, service_role;
+```
+
+Ce dernier doit être relancé à chaque nouvelle table de crée.
+
 ## Résumé
 
 - Migration de **Firebase** vers **Supabase** pour des raisons de coût et de simplicité.
