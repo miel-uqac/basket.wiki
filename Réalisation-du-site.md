@@ -13,15 +13,3 @@ Une **pipeline de déploiement continu (CD)** a ensuite été mise en place.
 2. Déploie automatiquement le résultat sur **GitHub Pages**.
 
 Cela permet de ne plus avoir à gérer manuellement le déploiement et de se concentrer uniquement sur le développement du site.
-
-## Développement local
-
-Pour travailler sur le site en local :
-
-1. Cloner le dépôt sur la branche appropriée.
-2. Installer les dépendances :
-
-```bash
-npm install
-npm run dev
-```
