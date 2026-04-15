@@ -71,3 +71,64 @@ SET player = null
 ```
 
 ---
+
+## Accès
+
+```
+/game?token=XXX
+```
+
+---
+
+## Lecture token
+
+```
+URLSearchParams
+```
+
+---
+
+## Flow
+
+```
+1. check rolling id
+2. check game existe
+3. check player
+4. lock si libre
+```
+
+---
+
+## Cas
+
+| Cas          | Résultat |
+| ------------ | -------- |
+| pas de game  | redirect |
+| player autre | refus    |
+| player null  | lock     |
+| player = moi | OK       |
+
+---
+
+## Score
+
+```
+SELECT users.score
+```
+
+---
+
+## Realtime
+
+```
+on change game → refetch
+```
+
+---
+
+## Quitter
+
+```
+UPDATE game SET player = null
+→ redirect leaderboard
+```
