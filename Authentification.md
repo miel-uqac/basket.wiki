@@ -4,6 +4,8 @@
 useAuth()
 ```
 
+A utiliser dans chaque page qui demande d'être connecté, la fonction vérifie la connexion, redirige vers le login si nécéssaire et renvoie l'objet utilisateur pour la page.
+
 ---
 
 ## Flow
@@ -39,7 +41,7 @@ user.id === NEXT_PUBLIC_ADMIN
 
 ---
 
-## Limite
+## Limites (à cause de l'utilisation de github pages)
 
 ```diff
 ❌ check côté client uniquement
