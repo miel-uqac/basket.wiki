@@ -2,7 +2,7 @@
 
 ```
 ❌ aucune sécurité serveur
-❌ tout côté client
+❌ tout côté client (limitation imposée par le prof mais un grand problème de sécurité et facilité de développement)
 ```
 
 ---
@@ -46,6 +46,8 @@ check uniquement via env
 - lock player sécurisé
 - score via function
 ```
+
+L'utilisation du RLS va permettre de résoudre la majorité des problèmes de sécurité si correctement configuré. L'utilisation des JWT via supabase également.
 
 ---
 
