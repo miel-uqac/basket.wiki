@@ -10,7 +10,14 @@
   * ### [Maquette](https://github.com/miel-uqac/basket/wiki/Maquette-du-site)
   * ### [Réalisation du site](https://github.com/miel-uqac/basket/wiki/R%C3%A9alisation-du-site)
   * ### [Backend](https://github.com/miel-uqac/basket/wiki/Backend)
-  * ### [Travailler sur le site](https://github.com/miel-uqac/basket/wiki/Travailler-sur-le-site)
+  * ### Travailler sur le site
+    * ### [Setup](https://github.com/miel-uqac/basket/wiki/Setup)
+    * ### [Architecture](https://github.com/miel-uqac/basket/wiki/Architecture)
+    * ### [Authentification](https://github.com/miel-uqac/basket/wiki/Authentification)
+    * ### [QR Codes](https://github.com/miel-uqac/basket/wiki/QR-Codes)
+    * ### [Fonctionnement des parties](https://github.com/miel-uqac/basket/wiki/Fonctionnement-des-parties)
+    * ### [Panneau Admin](https://github.com/miel-uqac/basket/wiki/Panneau-Admin)
+    * ### [Misc](https://github.com/miel-uqac/basket/wiki/Misc)
 # [Ancien] Site internet
 * ### [Guide d'installation](https://github.com/miel-uqac/basket/wiki/%5BAncien-Site-Web%5D-Guide-d'installation-et-de-d%C3%A9marrage)
 * ### [Architecture](https://github.com/miel-uqac/basket/wiki/%5BAncien%5DArchitecture)
