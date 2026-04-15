@@ -45,7 +45,7 @@ if countdown <= 0:
 
 ```
 si player actif:
-  reset countdown
+  reset countdown (on remet le refresh du token a la valeur max et on pause le countdown car partie en cours)
 ```
 
 ---
@@ -83,7 +83,7 @@ player = null
 
 ```
 updateToken()
-updateToken()  # hack realtime
+updateToken()  # update token est appelé deux fois, il y à une inconsistance avec le site et supabase realtime et un appel unique aléatoirement kick le joueur du panneau admin uniquement, kick le joueur de son appareil uniquement, ou les deux (fonctionnement attendu). le double appel à l'air de fonctionner mais peut produire 2 popups sur le client 
 ```
 
 ---
@@ -94,14 +94,6 @@ updateToken()  # hack realtime
 SELECT score
 → +10
 → UPDATE users
-```
-
----
-
-## QR
-
-```
-PROJECT_URL + /game?token=XXX
 ```
 
 ---
