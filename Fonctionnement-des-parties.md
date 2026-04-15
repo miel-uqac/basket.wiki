@@ -157,3 +157,31 @@ postgres_changes on game
 | ----- | ------------- |
 | panel | suivre player |
 | game  | sync état     |
+
+---
+
+# Schéma final
+
+```
+[PANEL]
+   ↓
+(token)
+   ↓
+[SUPABASE game]
+   ↓
+[QR]
+   ↓
+[USER]
+   ↓
+[GAME PAGE]
+   ↓
+(lock player)
+   ↓
+[PLAY]
+   ↓
+(score)
+   ↓
+(timeout / leave / kick)
+   ↓
+(reset)
+```
