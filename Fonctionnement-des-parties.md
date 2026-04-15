@@ -132,3 +132,28 @@ on change game → refetch
 UPDATE game SET player = null
 → redirect leaderboard
 ```
+
+---
+
+## Channel
+
+```
+"scores-live"
+```
+
+---
+
+## Event
+
+```
+postgres_changes on game
+```
+
+---
+
+## Utilisation
+
+| Page  | Usage         |
+| ----- | ------------- |
+| panel | suivre player |
+| game  | sync état     |
