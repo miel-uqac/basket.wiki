@@ -1,11 +1,17 @@
 ```bash
-git clone <url>
-cd <dossier>
+git clone https://github.com/miel-uqac/basket.git
+cd basket
+git checkout web (si applicable)
 npm i
+```
+
+Dev local :
+
+```
 npm run dev
 ```
 
-Build :
+Build le site en statique pour déploiement :
 
 ```bash
 npm run build
@@ -17,13 +23,14 @@ Output : `out/`
 
 ## Stack
 
-| Tech      | Rôle          | Doc                                                          |
-| --------- | ------------- | ------------------------------------------------------------ |
-| Next.js   | App / routing | [https://nextjs.org/docs](https://nextjs.org/docs)           |
-| React     | UI            | [https://react.dev](https://react.dev)                       |
-| Tailwind  | Styling       | [https://tailwindcss.com/docs](https://tailwindcss.com/docs) |
-| shadcn/ui | Components    | [https://ui.shadcn.com](https://ui.shadcn.com)               |
-| Supabase  | Backend       | [https://supabase.com/docs](https://supabase.com/docs)       |
+| Tech      | Rôle                 | Doc                                                          |
+| --------- | -------------------- | ------------------------------------------------------------ |
+| Next.js   | Framework            | [https://nextjs.org/docs](https://nextjs.org/docs)           |
+| React     | Base de nextjs       | [https://react.dev](https://react.dev)                       |
+| Tailwind  | CSS                  | [https://tailwindcss.com/docs](https://tailwindcss.com/docs) |
+| shadcn/ui | Components pré-faits | [https://ui.shadcn.com](https://ui.shadcn.com)               |
+| Supabase  | Backend              | [https://supabase.com/docs](https://supabase.com/docs)       |
+| Lucide    | Icônes               | [https://lucide.dev/guide/](https://lucide.dev/guide/)       |
 
 ---
 
@@ -31,8 +38,10 @@ Output : `out/`
 
 ```
 app/           → pages
-components/    → UI
-hooks/         → logique (auth)
-lib/           → accès Supabase
+components/    → éléments réutilisablees
+hooks/         → système d'authentification
+lib/           → fonctions
 public/        → assets
 ```
+
+La doc nextjs explique plus en détail le rôle de chacun des dossiers.
