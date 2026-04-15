@@ -67,7 +67,7 @@ SET player = null
 ## Problème critique
 
 ```
-❌ pas atomique → race condition possible
+❌ pas atomique → race condition possible mais complexe à résoudre
 ```
 
 ---
