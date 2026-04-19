@@ -43,7 +43,7 @@ Il sert à :
 
 ---
 
-## Rolling ID (problème résolu)
+## Rolling ID
 
 ### Problème
 
