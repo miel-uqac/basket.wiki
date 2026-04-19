@@ -11,6 +11,8 @@ Dev local :
 npm run dev
 ```
 
+Le site sera accessible en local via un url donnée dans le terminal.
+
 Build le site en statique pour déploiement :
 
 ```bash
