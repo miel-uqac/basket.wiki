@@ -5,8 +5,6 @@
 ❌ tout côté client (limitation imposée par le prof mais un grand problème de sécurité et facilité de développement)
 ```
 
----
-
 ## Actions sensibles exposées
 
 ```
@@ -16,13 +14,9 @@ DELETE game
 INSERT game
 ```
 
----
-
 ## Admin
 
 Vérifie uniquement via le fichier .env
-
----
 
 ## Risques
 
@@ -31,8 +25,6 @@ Vérifie uniquement via le fichier .env
 - score cheat
 - spam reset
 ```
-
----
 
 # TODO
 
@@ -47,16 +39,12 @@ Vérifie uniquement via le fichier .env
 
 L'utilisation du RLS va permettre de résoudre la majorité des problèmes de sécurité si correctement configuré. L'utilisation des JWT via supabase également.
 
----
-
 ## Important
 
 ```
 - remplacer DELETE/INSERT par UPDATE
 - protéger panel côté DB
 ```
-
----
 
 ## Optionnel
 
