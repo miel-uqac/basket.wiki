@@ -9,13 +9,11 @@ Le site possède un panneau admin qui sera affiché via le Raspberry Pi, son rô
 
 ## Rôles de la page
 
-```
-- générer token
-- afficher QR
-- suivre joueur
-- gérer score
-- kick joueur
-```
+* générer token
+* afficher QR
+* suivre joueur
+* gérer score
+* kick joueur
 
 ## Boucle principale
 
