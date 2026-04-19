@@ -25,7 +25,7 @@ Output : `out/`
 
 ## Stack
 
-| Tech      | Rôle                 | Doc                                                          |
+| Tech      | Rôle                 | Documentation                                                |
 | --------- | -------------------- | ------------------------------------------------------------ |
 | Next.js   | Framework            | [https://nextjs.org/docs](https://nextjs.org/docs)           |
 | React     | Base de nextjs       | [https://react.dev](https://react.dev)                       |
@@ -46,4 +46,4 @@ lib/           → fonctions
 public/        → assets
 ```
 
-La doc nextjs explique plus en détail le rôle de chacun des dossiers.
+La documentation de nextjs explique plus en détail le rôle de chacun des dossiers.
