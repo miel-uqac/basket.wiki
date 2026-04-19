@@ -1,10 +1,4 @@
-## Nature
-
-```
-écran de contrôle (frontend uniquement)
-```
-
----
+Le site possède un panneau admin qui sera affiché via le raspberry pi
 
 ## Accès
 
@@ -13,9 +7,7 @@
 → protégé par useAuth
 ```
 
----
-
-## Rôles
+## Rôles de la page
 
 ```
 - générer token
@@ -24,8 +16,6 @@
 - gérer score
 - kick joueur
 ```
-
----
 
 ## Boucle principale
 
@@ -38,8 +28,6 @@ every 1s:
 if countdown <= 0:
   updateToken()
 ```
-
----
 
 ### Condition
 
