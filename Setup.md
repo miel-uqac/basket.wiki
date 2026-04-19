@@ -21,8 +21,6 @@ npm run build
 
 Output : `out/`
 
----
-
 ## Stack
 
 | Tech      | Rôle                 | Documentation                                                |
@@ -33,8 +31,6 @@ Output : `out/`
 | shadcn/ui | Components pré-faits | [https://ui.shadcn.com](https://ui.shadcn.com)               |
 | Supabase  | Backend              | [https://supabase.com/docs](https://supabase.com/docs)       |
 | Lucide    | Icônes               | [https://lucide.dev/guide/](https://lucide.dev/guide/)       |
-
----
 
 ## Structure
 
