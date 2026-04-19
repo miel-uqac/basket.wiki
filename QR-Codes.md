@@ -1,3 +1,5 @@
+Le projet utilise des QR codes pour rejoindre les parties.
+
 ## Format
 
 ```
