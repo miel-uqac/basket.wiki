@@ -1,4 +1,4 @@
-Le site possède un panneau admin qui sera affiché via le raspberry pi
+Le site possède un panneau admin qui sera affiché via le Raspberry Pi, son rôle sera de gérer les parties et afficher les QRCodes pour rejoindre.
 
 ## Accès
 
