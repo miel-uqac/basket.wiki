@@ -26,8 +26,6 @@ admin check
 user.id === NEXT_PUBLIC_ADMIN
 ```
 
-## Protection réelle
-
 | Route          | Protection    |
 | -------------- | ------------- |
 | pages normales | login         |
