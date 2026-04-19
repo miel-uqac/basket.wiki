@@ -6,8 +6,6 @@ useAuth()
 
 A utiliser dans chaque page qui demande d'être connecté, la fonction vérifie la connexion, redirige vers le login si nécéssaire et renvoie l'objet utilisateur pour la page.
 
----
-
 ## Flow
 
 ```
@@ -22,15 +20,11 @@ route = /panel ?
 admin check
 ```
 
----
-
 ## Admin
 
 ```ts
 user.id === NEXT_PUBLIC_ADMIN
 ```
-
----
 
 ## Protection réelle
 
@@ -38,8 +32,6 @@ user.id === NEXT_PUBLIC_ADMIN
 | -------------- | ------------- |
 | pages normales | login         |
 | /panel         | login + admin |
-
----
 
 ## Limites (à cause de l'utilisation de github pages)
 
