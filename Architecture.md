@@ -13,7 +13,7 @@
 
 ## Variables importantes
 
-Le site est configurable via `.env` :
+Le site est configurable via le fichier `.env` :
 
 | Clé | Valeur | Docs |
 | - | - | - |
