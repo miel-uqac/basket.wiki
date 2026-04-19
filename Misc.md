@@ -20,9 +20,7 @@ INSERT game
 
 ## Admin
 
-```
-check uniquement via env
-```
+Vérifie uniquement via le fichier .env
 
 ---
 
