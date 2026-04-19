@@ -5,7 +5,7 @@ git checkout web (si applicable)
 npm i
 ```
 
-Dev local :
+Travailler sur le site en local :
 
 ```
 npm run dev
