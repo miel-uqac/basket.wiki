@@ -11,8 +11,6 @@
 
 * aucune API backend custom
 
----
-
 ## Variables importantes
 
 Le site est configurable via `.env` :
@@ -26,8 +24,6 @@ Le site est configurable via `.env` :
 | NEXT_PUBLIC_PROJECT_URL | https://miel-uqac.github.io/basket | url du site |
 | NEXT_PUBLIC_GAME_REFRESH | 300 | temps avant que le qrcode d'une partie sans joueur soit regenéré (5mn) |
 | NEXT_PUBLIC_IDLE_REFRESH | 180 | temps avant qu'un joueur soit exclu d'une partie sans rien faire (3mn) |
-
----
 
 ## Temps système
 
