@@ -1,3 +1,5 @@
+Le site stocke les informations des parties dans des tables :
+
 ## Table `game`
 
 | Champ   | Description  |
@@ -9,20 +11,14 @@
 
 ---
 
-## États
+## États de la colonne "player"
 
 ```
 player = null     → libre
 player = user_id  → occupé
 ```
 
----
-
-## Règle principale
-
-```
-1 seul joueur global
-```
+Donc par conséquent, 1 seul joueur global
 
 ---
 
@@ -46,7 +42,7 @@ leave / kick / timeout
 
 ---
 
-## Lock joueur
+## Requête SQL pour mettre à jour le joueur
 
 ```
 UPDATE game
@@ -55,7 +51,7 @@ SET player = user.id
 
 ---
 
-## Release
+## Requête SQL pour enlever le joueur d'une partie
 
 ```
 UPDATE game
@@ -67,12 +63,12 @@ SET player = null
 ## Problème critique
 
 ```
-❌ pas atomique → race condition possible mais complexe à résoudre
+❌ pas atomique → il y a une race condition possible mais complexe à résoudre
 ```
 
 ---
 
-## Accès
+## Accès aux parties
 
 ```
 /game?token=XXX
@@ -83,7 +79,7 @@ SET player = null
 ## Lecture token
 
 ```
-URLSearchParams
+via URLSearchParams
 ```
 
 ---
@@ -99,7 +95,7 @@ URLSearchParams
 
 ---
 
-## Cas
+## Cas de figures
 
 | Cas          | Résultat |
 | ------------ | -------- |
@@ -110,7 +106,7 @@ URLSearchParams
 
 ---
 
-## Score
+## Récupération du score
 
 ```
 SELECT users.score
@@ -118,36 +114,22 @@ SELECT users.score
 
 ---
 
-## Realtime
-
-```
-on change game → refetch
-```
-
----
-
-## Quitter
+## Quitter une partie
 
 ```
 UPDATE game SET player = null
-→ redirect leaderboard
+→ redirige vers le leaderboard
 ```
 
 ---
 
-## Channel
+## Channel (pour le realtime de supabase)
 
 ```
 "scores-live"
 ```
 
----
-
-## Event
-
-```
-postgres_changes on game
-```
+Recupère via postgres_changes
 
 ---
 
