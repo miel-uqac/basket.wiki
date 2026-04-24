@@ -1,5 +1,3 @@
-# Fonctionnement des parties
-
 ## Structure de la table `game`
 
 La table `game` contient toujours exactement une ligne, identifiée par `pk = 1`. Elle représente l'état global de la partie en cours.
