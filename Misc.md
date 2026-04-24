@@ -1,54 +1,31 @@
+# Sécurité et axes d'amélioration
+
 ## État actuel
 
-```
-❌ aucune sécurité serveur
-❌ tout côté client (limitation imposée par le prof mais un grand problème de sécurité et facilité de développement)
-```
+Le site ne dispose d'aucune sécurité côté serveur. Toutes les requêtes à la base de données sont effectuées directement depuis le navigateur de l'utilisateur, sans validation ni autorisation côté Supabase. C'est une contrainte imposée par l'hébergement sur GitHub Pages, qui ne permet pas d'exécuter du code serveur.
 
-## Actions sensibles exposées
+Les opérations suivantes sont donc accessibles à n'importe quel utilisateur connecté, y compris en dehors de l'interface du site (via des requêtes directes à l'API Supabase) :
 
-```
-UPDATE users.score
-UPDATE game.player
-DELETE game
-INSERT game
-```
+- Modifier le score de n'importe quel utilisateur (`UPDATE users.score`).
+- Prendre le contrôle d'une partie (`UPDATE game.player`).
+- Supprimer ou recréer la ligne de partie (`DELETE / INSERT game`).
 
-## Admin
+La protection du panneau admin est uniquement visuelle (voir [Authentification](Authentification)).
 
-Vérifie uniquement via le fichier .env
+## Améliorations critiques
 
-## Risques
+**Row Level Security (RLS)** — Supabase permet de définir des règles d'accès directement au niveau de la base de données, en fonction du JWT de l'utilisateur connecté. Activer le RLS sur les tables `users` et `game` permettrait de garantir que les modifications ne sont possibles que dans les cas légitimes (par exemple : un utilisateur ne peut modifier que son propre score, et seulement via une fonction Supabase validée). La documentation officielle est disponible ici : https://supabase.com/docs/guides/database/postgres/row-level-security
 
-```
-- takeover game
-- score cheat
-- spam reset
-```
+**Mise à jour du score via une fonction Supabase** — Plutôt que de lire le score puis de l'écrire depuis le client (ce qui crée une fenêtre de vulnérabilité), il serait préférable de déléguer cette logique à une [Database Function](https://supabase.com/docs/guides/database/functions) PostgreSQL qui incrémente le score de manière atomique et sécurisée.
 
-# TODO
+**Remplacement du DELETE/INSERT par un UPDATE** — La fonction `updateToken()` supprime et recrée la ligne de partie à chaque renouvellement. Un simple `UPDATE` serait plus robuste et moins susceptible de créer des états incohérents.
 
-## Critique
+## Améliorations importantes
 
-```
-- RLS sur game
-- RLS sur users
-- lock player sécurisé
-- score via function
-```
+**Protection du panneau admin côté base de données** — Actuellement, rien n'empêche un utilisateur non-admin d'écrire directement dans la table `game` via l'API. Une règle RLS sur cette table résoudrait ce problème.
 
-L'utilisation du RLS va permettre de résoudre la majorité des problèmes de sécurité si correctement configuré. L'utilisation des JWT via supabase également.
+## Améliorations optionnelles
 
-## Important
+**Historique des parties** — La table `game` ne conserve aucune trace des parties passées. Ajouter une table d'historique permettrait d'afficher des statistiques par session, le nombre de parties jouées, etc.
 
-```
-- remplacer DELETE/INSERT par UPDATE
-- protéger panel côté DB
-```
-
-## Optionnel
-
-```
-- logs
-- historique game
-```
+**Logs** — Aucun log n'est actuellement conservé, ce qui rend difficile le diagnostic des problèmes en production.
