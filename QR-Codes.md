@@ -1,123 +1,86 @@
-Le projet utilise des QR codes pour rejoindre les parties.
+## Rôle des QR codes
 
-## Format
-
-```
-[PROJECT_URL]/game?token=[UUID]
-```
-
-Le QR code encode une URL complète vers la page `/game` avec un **token unique**.
-
-* permet un accès direct ou via l'UI du site
-* évite toute dépendance à un état local (tout vient du token)
-
----
-
-## Génération
+Les QR codes sont le point d'entrée pour rejoindre une partie. Chaque QR code encode une URL complète vers la page `/game` avec un token unique :
 
 ```
-crypto.randomUUID()
+https://[PROJECT_URL]/game?token=[UUID]
 ```
 
-Chaque token est :
+Ce mécanisme permet d'accéder à la partie directement depuis la caméra du téléphone, sans passer par l'interface du site. Tout l'état de la partie vient du token contenu dans l'URL — il n'y a pas de dépendance à un état local ou à des cookies.
 
-* unique (évite collisions)
-* imprévisible (empêche guess)
-* temporaire (change régulièrement - voir le fonctionnement des parties & page admin)
+## Génération du token
 
----
+Chaque token est un UUID v4 généré avec l'API native du navigateur :
 
-## Pourquoi un token ?
-
-Le token représente **une session de jeu active**.
-
-```
-1 token = 1 session = 1 joueur max
+```ts
+const uuid = window.crypto.randomUUID()
 ```
 
-Il sert à :
+Un UUID est unique (les collisions sont statistiquement impossibles), imprévisible (impossible à deviner par brute force), et temporaire (il est remplacé régulièrement par le panneau admin). Voir la page [Panneau admin](Panneau-Admin) pour le mécanisme de renouvellement.
 
-* identifier la partie active
-* empêcher plusieurs joueurs de rejoindre en même temps
-* synchroniser tous les clients sur la même session
+## Lecture du QR code
 
----
+La page `/qr` utilise la caméra arrière du téléphone pour lire les QR codes en continu. Les images de la caméra sont dessinées dans un canvas HTML invisible, puis analysées trame par trame avec la bibliothèque [jsQR](https://github.com/cozmo/jsQR).
 
-## Rolling ID
+Quand un QR code est détecté, la fonction `checkQrData()` (définie dans `lib/uqac-lib.ts`) vérifie que l'URL encodée correspond bien au format attendu avant d'extraire le token :
+
+```ts
+export function checkQrData(data: string) {
+    if (data.startsWith(`${process.env.NEXT_PUBLIC_PROJECT_URL}/game?token=`)) {
+        return data.split("token=")[1]
+    }
+    return ""
+}
+```
+
+Si le token est valide, l'utilisateur est automatiquement redirigé vers `/game?token=...`.
+
+## Système de rolling ID (double token)
 
 ### Problème
 
-Quand le QR change :
+Quand le panneau admin renouvelle le QR code, il peut y avoir un court instant où l'ancien QR code est encore à l'écran (ou vient d'être scanné) alors que la base de données contient déjà le nouveau token. Sans mécanisme de transition, ce scan produirait une erreur "partie introuvable".
+
+### Solution
+
+La table `game` conserve toujours deux tokens en parallèle :
+
+- `id` : le token actif, encodé dans le QR code affiché en ce moment.
+- `last_id` : l'ancien token, conservé pendant un cycle pour tolérer les scans en retard.
+
+Quand un utilisateur arrive sur `/game?token=XXX` et que ce token correspond au `last_id` (et non au `id` actif), le site le redirige automatiquement vers le nouveau token :
 
 ```
-ancien QR → encore scanné
-nouveau QR → déjà affiché
+Scan de l'ancien QR code
+         │
+         ▼
+  match sur last_id
+         │
+         ▼
+  récupération du nouveau id
+         │
+         ▼
+  redirection transparente vers /game?token=[nouveau id]
 ```
 
-sans solution :
+L'utilisateur ne voit jamais d'erreur — la transition est invisible.
+
+## Cycle de vie d'un token
 
 ```
-scan → token invalide → erreur
+Génération du token (panneau admin)
+         │
+         ▼
+    devient "id" (token actif, affiché dans le QR)
+         │
+         ▼
+    renouvellement (nouveau token généré)
+         │
+         ▼
+    devient "last_id" (fallback pendant un cycle)
+         │
+         ▼
+    supprimé au cycle suivant
 ```
 
----
-
-### Solution : double token
-
-### DB
-
-```
-id       = token actuel (valide)
-last_id  = ancien token (encore accepté temporairement)
-```
-
-permet une **tolérance pendant la transition**, évite :
-
-* erreurs utilisateur
-* scans “pile au mauvais moment”
-
----
-
-## Redirection
-
-```
-SELECT id WHERE last_id = token
-→ redirect vers nouveau token
-```
-
-si un utilisateur utilise un ancien QR :
-
-1. on détecte que c’est un `last_id`
-2. on récupère le nouveau `id`
-3. on redirige automatiquement
-
-```
-ancien QR scanné
-    ↓
-match last_id
-    ↓
-redirect vers nouveau token
-    ↓
-expérience transparente
-```
-
-l’utilisateur ne voit jamais l’erreur
-
----
-
-## Cycle de vie d’un token
-
-```
-[génération]
-    ↓
-devient id (actif)
-    ↓
-remplacé par nouveau token
-    ↓
-devient last_id (fallback)
-    ↓
-supprimé au cycle suivant
-```
-
-Note : si la page du panneau admin est rafraichie (la page est celle qui gère les tokens) alors tout est réinitalisé à un état vide avec un token et aucun fallback (jusqu'au prochain changement de token)
-
+**Note :** si la page du panneau admin est rafraîchie manuellement, la table `game` est réinitialisée avec un nouveau token et aucun `last_id`. Il n'y aura pas de fallback avant le prochain renouvellement automatique.
