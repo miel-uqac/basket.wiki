@@ -1,8 +1,8 @@
 ## Accès
 
-Le panneau admin est accessible à l'adresse `/panel`. Il est protégé par `useAuth()`, qui vérifie à la fois que l'utilisateur est connecté et que son UUID correspond à `NEXT_PUBLIC_ADMIN` dans le fichier `.env`. Toute autre tentative d'accès est redirigée vers `/login`.
-
 Le panneau est conçu pour être affiché sur l'écran de la borne (Raspberry Pi) et non sur un téléphone.
+
+Le panneau admin est accessible à l'adresse `/panel`. Il est protégé par `useAuth()`, qui vérifie à la fois que l'utilisateur est connecté et que son UUID correspond à `NEXT_PUBLIC_ADMIN` dans le fichier `.env`. Toute autre tentative d'accès est redirigée vers `/login`.
 
 ## Rôle du panneau
 
