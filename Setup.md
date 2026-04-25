@@ -11,7 +11,6 @@ Cloner le dépôt, puis installer les dépendances :
 ```bash
 git clone https://github.com/miel-uqac/basket.git
 cd basket
-git checkout web
 npm install
 ```
 
